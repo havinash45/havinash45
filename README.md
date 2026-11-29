@@ -13,7 +13,7 @@
   <br />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=900&color=FF3D5A&center=true&vCenter=true&width=680&height=36&lines=Python+Full-Stack+Developer+(Django+%7C+Flask+%7C+FastAPI);AI+%26+Machine+Learning+Enthusiast+(CNN+%7C+Computer+Vision);B.Tech+CSE+2026+Graduate+%7C+Open+to+Entry-Level+Roles" alt="Role Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=900&color=FF3D5A&center=true&vCenter=true&width=680&height=36&lines=Python+Full-Stack+Developer+(Django+%7C+Flask+%7C+FastAPI);AI+%26+Machine+Learning+Enthusiast;B.Tech+CSE+2026+Graduate+%7C+Open+to+Entry-Level+Roles" alt="Role Typing SVG" />
   </a>
 
   <br /><br />

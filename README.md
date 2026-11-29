@@ -1,15 +1,23 @@
 <!-- GitHub Profile README — Sunkara Havinash -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070a,50:7a0f24,100:e5132b&height=210&section=header&text=Sunkara%20Havinash&fontSize=46&fontColor=f4f1ec&fontAlignY=38&desc=Python%20Full-Stack%20%26%20AI%2FML%20Developer%20%7C%20B.Tech%20CSE%20(2026)%20Fresher&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Sunkara Havinash Banner" />
-</div>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=900&color=FF3D5A&center=true&vCenter=true&width=640&lines=Python+Full-Stack+Developer+(Django+%7C+Flask+%7C+FastAPI);AI+%26+Machine+Learning+Enthusiast+(CNN+%7C+Computer+Vision);B.Tech+CSE+2026+Graduate+%7C+Open+to+Entry-Level+Roles" alt="Typing SVG" />
+  <!-- OPTIONAL PORTRAIT BANNER: Upload public/assets/og-image.jpg to your repo and uncomment the line below -->
+  <!-- <img src="./og-image.jpg" width="100%" alt="Sunkara Havinash — Python Full-Stack & AI/ML Developer" /> -->
+
+  <br />
+
+  <a href="https://github.com/havinash45">
+    <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=700&size=48&pause=10000&color=F4F1EC&center=true&vCenter=true&width=680&height=68&lines=SUNKARA+HAVINASH" alt="Sunkara Havinash" />
   </a>
-</p>
 
-<p align="center">
+  <br />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=900&color=FF3D5A&center=true&vCenter=true&width=680&height=36&lines=Python+Full-Stack+Developer+(Django+%7C+Flask+%7C+FastAPI);AI+%26+Machine+Learning+Enthusiast+(CNN+%7C+Computer+Vision);B.Tech+CSE+2026+Graduate+%7C+Open+to+Entry-Level+Roles" alt="Role Typing SVG" />
+  </a>
+
+  <br /><br />
+
   <a href="https://www.linkedin.com/in/sunkara-havinash/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -19,7 +27,9 @@
   <a href="https://github.com/havinash45" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
+  <img src="https://img.shields.io/badge/Python_Full--Stack_%26_AI%2FML-E5132B?style=for-the-badge" alt="Python Full-Stack & AI/ML" />
+
+</div>
 
 <hr />
 
@@ -209,8 +219,4 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=havinash45&theme=radical&background=0d1117&border=e5132b&ring=ff3d5a&fire=ff3d5a&currStreakLabel=ff3d5a" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070a,50:7a0f24,100:e5132b&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
